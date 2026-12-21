@@ -1,16 +1,16 @@
 [
  {
-  "file": "hld-whatsapp-new-year.mp4",
-  "title": "रात 12 बजे करोड़ों 'Happy New Year'... WhatsApp crash क्यों नहीं होता? 🎆 | System Design #Shorts",
-  "desc": "At midnight on New Year's Eve crores of messages go out in the same second. How does WhatsApp survive it? Persistent WebSocket connections, offline queues, delivery ticks, sharding by user ID and pre-scaling, told as a story in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #HLD #WhatsApp #NewYear",
+  "file": "hld-christmas-flash-sale.mp4",
+  "title": "Christmas Sale: 1000 PS5, 10 लाख buyers... oversell क्यों नहीं होता? 🎄 | System Design #Shorts",
+  "desc": "Christmas Eve midnight: 1,000 consoles and 10 lakh buyers. How does a flash sale avoid selling the same unit twice? Race conditions, atomic stock decrement with Redis, 10-minute reservations, a virtual waiting room and pre-scaling, told as a story in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #HLD #Christmas #FlashSale",
   "tags": [
    "system design",
    "hld",
-   "whatsapp",
-   "websocket",
-   "message queue",
-   "sharding",
-   "new year",
+   "flash sale",
+   "race condition",
+   "redis",
+   "inventory",
+   "christmas",
    "system design interview",
    "hinglish"
   ]

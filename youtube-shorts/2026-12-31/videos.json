@@ -1,0 +1,18 @@
+[
+ {
+  "file": "hld-whatsapp-new-year.mp4",
+  "title": "रात 12 बजे करोड़ों 'Happy New Year'... WhatsApp crash क्यों नहीं होता? 🎆 | System Design #Shorts",
+  "desc": "At midnight on New Year's Eve crores of messages go out in the same second. How does WhatsApp survive it? Persistent WebSocket connections, offline queues, delivery ticks, sharding by user ID and pre-scaling, told as a story in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #HLD #WhatsApp #NewYear",
+  "tags": [
+   "system design",
+   "hld",
+   "whatsapp",
+   "websocket",
+   "message queue",
+   "sharding",
+   "new year",
+   "system design interview",
+   "hinglish"
+  ]
+ }
+]

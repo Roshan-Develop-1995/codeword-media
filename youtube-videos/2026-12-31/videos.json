@@ -1,0 +1,17 @@
+[
+ {
+  "file": "hld-whatsapp-new-year-en-landscape.mp4",
+  "title": "Crores of 'Happy New Year' Messages at Midnight: Why WhatsApp Doesn't Crash | System Design",
+  "desc": "At midnight on New Year's Eve, crores of people send 'Happy New Year' in the same second. This story walks through how a chat system like WhatsApp survives that spike: persistent WebSocket connections, store-and-forward offline queues, what the single, double and blue ticks mean, sharding users across servers, and pre-scaling before big events.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#SystemDesign #HLD #WhatsApp #CodeWord",
+  "tags": [
+   "system design",
+   "hld",
+   "whatsapp",
+   "websocket",
+   "message queue",
+   "sharding",
+   "new year",
+   "system design interview"
+  ]
+ }
+]

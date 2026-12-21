@@ -1,16 +1,16 @@
 [
  {
-  "file": "hld-whatsapp-new-year-en-landscape.mp4",
-  "title": "Crores of 'Happy New Year' Messages at Midnight: Why WhatsApp Doesn't Crash | System Design",
-  "desc": "At midnight on New Year's Eve, crores of people send 'Happy New Year' in the same second. This story walks through how a chat system like WhatsApp survives that spike: persistent WebSocket connections, store-and-forward offline queues, what the single, double and blue ticks mean, sharding users across servers, and pre-scaling before big events.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#SystemDesign #HLD #WhatsApp #CodeWord",
+  "file": "hld-christmas-flash-sale-en-landscape.mp4",
+  "title": "Christmas Flash Sale: 1,000 Consoles, 10 Lakh Buyers, Zero Overselling | System Design",
+  "desc": "On Christmas Eve at midnight, a store drops 1,000 PS5 consoles and 10 lakh people press Buy at once. This story shows why a naive check-then-buy flow oversells (a race condition), and how real flash-sale systems fix it: atomic stock decrement with Redis DECR, reservations with a 10-minute timeout, a virtual waiting room that meters traffic into checkout, and pre-scaling before the sale.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#SystemDesign #HLD #FlashSale #CodeWord",
   "tags": [
    "system design",
    "hld",
-   "whatsapp",
-   "websocket",
-   "message queue",
-   "sharding",
-   "new year",
+   "flash sale",
+   "race condition",
+   "redis",
+   "inventory",
+   "christmas",
    "system design interview"
   ]
  },
