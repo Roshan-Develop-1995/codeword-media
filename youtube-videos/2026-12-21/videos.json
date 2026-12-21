@@ -1,0 +1,74 @@
+[
+ {
+  "file": "hld-whatsapp-new-year-en-landscape.mp4",
+  "title": "Crores of 'Happy New Year' Messages at Midnight: Why WhatsApp Doesn't Crash | System Design",
+  "desc": "At midnight on New Year's Eve, crores of people send 'Happy New Year' in the same second. This story walks through how a chat system like WhatsApp survives that spike: persistent WebSocket connections, store-and-forward offline queues, what the single, double and blue ticks mean, sharding users across servers, and pre-scaling before big events.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#SystemDesign #HLD #WhatsApp #CodeWord",
+  "tags": [
+   "system design",
+   "hld",
+   "whatsapp",
+   "websocket",
+   "message queue",
+   "sharding",
+   "new year",
+   "system design interview"
+  ]
+ },
+ {
+  "file": "lld-observer-order-tracking-en-landscape.mp4",
+  "title": "Observer Pattern Explained: How One Order Update Reaches Everyone | Low Level Design",
+  "desc": "Your food order goes 'out for delivery' and the app, SMS, restaurant and rider all know in the same second. This video shows why calling each one from the Order class becomes tight coupling, and how the Observer pattern fixes it with a listener interface, subscribe() and a single notify loop, so new channels like WhatsApp are added without touching Order (open/closed principle). Java code included.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#LowLevelDesign #DesignPatterns #Java #CodeWord",
+  "tags": [
+   "low level design",
+   "lld",
+   "observer pattern",
+   "design patterns",
+   "java",
+   "open closed principle",
+   "system design interview"
+  ]
+ },
+ {
+  "file": "dsa-sliding-window-best-streak-en-landscape.mp4",
+  "title": "Sliding Window Technique: Best 3-Match Streak in O(n) | DSA Explained",
+  "desc": "A selector wants the player's best run across three consecutive matches. Brute force re-adds the same numbers again and again in O(n×k). The sliding window adds the new value and subtracts the one leaving, finding the best streak (194) in O(n). Short Python code included, plus a follow-up challenge: longest substring without repeating characters.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#DSA #SlidingWindow #LeetCode #CodeWord",
+  "tags": [
+   "dsa",
+   "sliding window",
+   "leetcode",
+   "coding interview",
+   "algorithms",
+   "python",
+   "time complexity"
+  ]
+ },
+ {
+  "file": "ai-tokens-strawberry-en-landscape.mp4",
+  "title": "Why AI Struggles to Count the R's in 'Strawberry': Tokens Explained | AI Concepts",
+  "desc": "An AI can write essays and code, yet often miscounts the r's in 'strawberry'. The reason: language models read tokens, not letters. This video shows how text is split into tokens and turned into numbers, why tokenizing makes models faster and cheaper, why API pricing is per token, and why languages like Hindi often use more tokens than English.\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#AI #LLM #Tokenization #CodeWord",
+  "tags": [
+   "ai",
+   "llm",
+   "tokens",
+   "tokenization",
+   "chatgpt",
+   "generative ai",
+   "ai concepts"
+  ]
+ },
+ {
+  "file": "news-crypto-theft-10b-en-landscape.mp4",
+  "title": "Crypto Theft Hits a Record $10 Billion in 2026 | Tech News",
+  "desc": "Chainalysis reports a record $10 billion in crypto stolen in 2026, more than double the year before, across 350+ attacks. The October Binance hack alone was $6.4 billion, about 65% of the total. North Korea-linked hackers are suspected of about $8 billion across 41 attacks, and code exploits rose after major open-weight AI model releases. We end with three practical safety tips.\n\nSource: Chainalysis report via Cointelegraph (Dec 17, 2026).\n\n🎬 Also on YouTube Shorts and Instagram (@codeword.dev).\n🔔 Subscribe to Code Word for daily videos on System Design, Low Level Design, DSA, AI concepts and tech news.\n#TechNews #Crypto #CyberSecurity #CodeWord",
+  "tags": [
+   "tech news",
+   "crypto",
+   "bitcoin",
+   "binance hack",
+   "cybersecurity",
+   "chainalysis",
+   "north korea",
+   "hackers"
+  ]
+ }
+]

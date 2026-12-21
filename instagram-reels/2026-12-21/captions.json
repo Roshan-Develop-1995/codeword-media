@@ -1,0 +1,22 @@
+[
+ {
+  "file": "hld-whatsapp-new-year.mp4",
+  "caption": "रात 12 बजे करोड़ों 'Happy New Year'... WhatsApp crash क्यों नहीं होता? 🎆 | System Design\n\nAt midnight on New Year's Eve crores of messages go out in the same second. How does WhatsApp survive it? Persistent WebSocket connections, offline queues, delivery ticks, sharding by user ID and pre-scaling, told as a story in Hinglish.\n\n🎬 Full English version on YouTube: link in the first comment.\nFollow @codeword.dev for daily tech in Hinglish 🔔\n#CodeWord #Hinglish #SystemDesign #HLD #WhatsApp #NewYear"
+ },
+ {
+  "file": "lld-observer-order-tracking.mp4",
+  "caption": "Order 'Out for delivery'... 4 जगह update एक साथ कैसे? 🛵 | Observer Pattern LLD\n\nOne order status change reaches the app, SMS, restaurant and rider at once. The Observer pattern explained with Java code: from tightly coupled code to a clean listener list that follows the open/closed principle. Low level design in Hinglish.\n\n🎬 Full English version on YouTube: link in the first comment.\nFollow @codeword.dev for daily tech in Hinglish 🔔\n#CodeWord #Hinglish #LLD #DesignPatterns #Java #CodingInterview"
+ },
+ {
+  "file": "dsa-sliding-window-best-streak.mp4",
+  "caption": "Best 3-match streak निकालो O(n) में 🏏 | Sliding Window DSA\n\nFind the best run of 3 consecutive matches without re-adding numbers. Brute force O(n×k) vs the sliding window O(n) trick, with Python code. DSA in Hinglish.\n\n🎬 Full English version on YouTube: link in the first comment.\nFollow @codeword.dev for daily tech in Hinglish 🔔\n#CodeWord #Hinglish #DSA #SlidingWindow #LeetCode #CodingInterview"
+ },
+ {
+  "file": "ai-tokens-strawberry.mp4",
+  "caption": "AI को 'strawberry' में r गिनना क्यों नहीं आता? 🍓 | AI Tokens\n\nLanguage models don't read letters, they read tokens: chunks of words turned into numbers. That's why counting letters trips them up, and why API bills are counted in tokens. AI concepts explained in Hinglish.\n\n🎬 Full English version on YouTube: link in the first comment.\nFollow @codeword.dev for daily tech in Hinglish 🔔\n#CodeWord #Hinglish #AI #LLM #Tokens #GenAI"
+ },
+ {
+  "file": "news-crypto-theft-10b.mp4",
+  "caption": "2026 में hackers ने चुराया $10 Billion का crypto 😱 | Tech News\n\nChainalysis says crypto theft hit a record $10 billion in 2026, more than double last year. The $6.4B Binance hack, North Korea-linked hackers behind about $8B, and how AI is changing attacks. Plus 3 safety tips. Tech news in Hinglish.\n\nSource: Chainalysis via Cointelegraph (Dec 17, 2026).\n\n🎬 Full English version on YouTube: link in the first comment.\nFollow @codeword.dev for daily tech in Hinglish 🔔\n#CodeWord #Hinglish #TechNews #Crypto #CyberSecurity #Binance"
+ }
+]

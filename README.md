@@ -22,3 +22,4 @@ The Shorts and Reels are the same video files, so git stores them only once.
 | Date | HLD | LLD | DSA | AI | News |
 |---|---|---|---|---|---|
 | 2026-12-20 | IPL live streaming at scale | Token bucket rate limiter | Two Sum | Embeddings | OpenAI Skydive |
+| 2026-12-21 | WhatsApp New Year midnight spike | Observer pattern (order tracking) | Sliding window | Tokens (strawberry) | Record $10B crypto theft |
