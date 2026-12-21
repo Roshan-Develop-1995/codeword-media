@@ -1,0 +1,76 @@
+[
+ {
+  "file": "hld-ipl-streaming.mp4",
+  "title": "IPL Final में 5 करोड़ Viewers, फिर भी Buffer नहीं? 🏏 | System Design #Shorts",
+  "desc": "Crores of people watch the same live stream and it doesn't crash. Here's how: video chunks, CDN edge servers, adaptive bitrate, and pre-scaling, explained as a story in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #CodingInterview #HLD #CDN",
+  "tags": [
+   "system design",
+   "hld",
+   "cdn",
+   "adaptive bitrate",
+   "live streaming",
+   "ipl",
+   "system design hindi",
+   "hinglish"
+  ]
+ },
+ {
+  "file": "lld-rate-limiter.mp4",
+  "title": "Bot ने भेजे 10,000 OTP/sec… Token Bucket ने रोका 🪣 | LLD #Shorts",
+  "desc": "How a token bucket rate limiter stops OTP spam bots, with the class design in code. Low level design explained in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #CodingInterview #LLD #RateLimiter",
+  "tags": [
+   "low level design",
+   "lld",
+   "rate limiter",
+   "token bucket",
+   "system design interview",
+   "hinglish",
+   "otp"
+  ]
+ },
+ {
+  "file": "dsa-two-sum.mp4",
+  "title": "₹500 Gift Card और Two Sum का जादू 🎁 | O(n²) से O(n) #Shorts",
+  "desc": "Two Sum explained as a story: brute force vs the HashSet one-pass trick. DSA in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #CodingInterview #DSA #LeetCode",
+  "tags": [
+   "dsa",
+   "two sum",
+   "leetcode",
+   "hashset",
+   "coding interview",
+   "dsa hindi",
+   "hinglish",
+   "algorithms"
+  ]
+ },
+ {
+  "file": "ai-embeddings.mp4",
+  "title": "AI को Meaning कैसे समझ आता है? Embeddings 🧠 | AI Core #Shorts",
+  "desc": "Words become numbers, similar meanings sit close together. Embeddings and cosine similarity, the foundation of search, recommendations and RAG, explained in Hinglish.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #CodingInterview #AI #Embeddings",
+  "tags": [
+   "embeddings",
+   "ai",
+   "machine learning",
+   "cosine similarity",
+   "rag",
+   "ai hindi",
+   "hinglish",
+   "llm"
+  ]
+ },
+ {
+  "file": "news-openai-skydive.mp4",
+  "title": "ChatGPT अब खुद आपका Computer चलाएगा? OpenAI Skydive 🤖 #Shorts",
+  "desc": "OpenAI launched Skydive in the ChatGPT desktop app: it sees your screen and clicks, types and scrolls by voice. Mac from Dec 14, Windows from Dec 18. Who gets it, and what to be careful about.\n\n🔔 Subscribe for daily Hinglish shorts on System Design, LLD, DSA, AI & Tech News.\n#Shorts #CodeWord #Hinglish #SystemDesign #CodingInterview #TechNews #OpenAI #ChatGPT",
+  "tags": [
+   "openai",
+   "chatgpt",
+   "skydive",
+   "ai agent",
+   "computer use",
+   "tech news",
+   "tech news hindi",
+   "hinglish"
+  ]
+ }
+]
